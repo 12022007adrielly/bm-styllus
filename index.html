@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>BM STYLLUS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="faixa-preta">
+  <div class="container-topo">
+    <div class="logo">BM STYLLUS</div>
+
+    <div class="pesquisa">
+      <input type="text" placeholder="O que você está procurando?">
+    </div>
+
+    <button class="btn-carrinho" onclick="abrirCarrinho()">🛍️</button>
+  </div>
+</header>
+
+<main class="vitrine">
+
+  <div class="card-produto">
+    <img src="img/1.jpg.jpeg">
+    <div class="info">
+      <h3>Calça Moletom com Proteção UV</h3>
+      <p>Conforto incomparável e proteção UV</p>
+      <button onclick="adicionarCarrinho(this)">Adicionar</button>
+    </div>
+  </div>
+
+  <div class="card-produto">
+    <img src="img/2.jpg.jpeg">
+    <div class="info">
+      <h3>Calça Esportiva com Bolsos</h3>
+      <p>Compressão, respirável e zero transparência</p>
+      <button onclick="adicionarCarrinho(this)">Adicionar</button>
+    </div>
+  </div>
+
+  <div class="card-produto">
+    <img src="img/3.jpg.jpeg">
+    <div class="info">
+      <h3>Calça Lipo Modeladora</h3>
+      <p>Efeito lipo com cinta integrada</p>
+      <button onclick="adicionarCarrinho(this)">Adicionar</button>
+    </div>
+  </div>
+
+  <div class="card-produto">
+    <img src="img/4.jpg.jpeg">
+    <div class="info">
+      <h3>Camisa Proteção UV</h3>
+      <p>Ideal para atividades ao sol</p>
+      <button onclick="adicionarCarrinho(this)">Adicionar</button>
+    </div>
+  </div>
+
+  <div class="card-produto">
+    <img src="img/5.jpg.jpeg">
+    <div class="info">
+      <h3>Camisa Infantil Proteção UV</h3>
+      <p>Segurança e conforto para os pequenos</p>
+      <button onclick="adicionarCarrinho(this)">Adicionar</button>
+    </div>
+  </div>
+
+</main>
+
+<!-- CARRINHO -->
+<div class="modal" id="modalCarrinho">
+  <div class="conteudo-modal">
+    <h2>Seu Carrinho</h2>
+    <div id="listaCarrinho"></div>
+
+    <button class="btn-finalizar" onclick="finalizarWhats()">Finalizar no WhatsApp</button>
+    <button class="fechar" onclick="fecharCarrinho()">Fechar</button>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
